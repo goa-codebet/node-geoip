@@ -1,6 +1,6 @@
 {
 	"name": "@codebet/geoip-lite-auto-update",
-	"version": "1.4.245",
+	"version": "1.4.246",
 	"description": "A light weight native JavaScript implementation of GeoIP API from MaxMind",
 	"keywords": [
 		"geo",
